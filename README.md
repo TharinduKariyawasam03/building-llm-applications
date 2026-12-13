@@ -45,23 +45,12 @@ This repository documents my practical journey from understanding LLM fundamenta
 | Lesson | Topic | Status |
 |---|---|---|
 | 5 | LangChain Essentials | Completed |
-| 6 | Your First LLM App | Completed |
+| 6 | First LLM App | Completed |
 | 7 | Messages and Prompts | Completed |
 | 8 | Streaming and Batch | Completed |
 | 9 | Structured Output | Completed |
 | 10 | A Chatbot with Memory | Completed |
 
-### Upcoming Topics
-
-- Retrieval-Augmented Generation (RAG)
-- Document Loading and Chunking
-- Embeddings and Vector Stores
-- RAG Pipelines
-- AI Agents and Tool Calling
-- Multi-Agent Systems
-- Agentic Workflows
-- Fine-Tuning and Quantization
-- Production LLM Applications
 
 ## 📂 Repository Structure
 
@@ -107,8 +96,6 @@ building-llm-applications/
 ├── pyproject.toml
 └── uv.lock
 ```
-
-*The structure above describes the intended lesson-file organization. Update it as new lessons and files are added.*
 
 ## ⚙️ Getting Started
 
